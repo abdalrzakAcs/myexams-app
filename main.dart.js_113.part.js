@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,D,E,C={
-cBj(d,e){var x=new C.c4_(e)
+cBm(d,e){var x=new C.c41(e)
 if(x.$1(B.baF))return 6
 if(x.$1(B.baG))return 1
 if(x.$1(B.b2b))return 2
@@ -9,17 +9,17 @@ if(x.$1(B.b5k))return 3
 if(x.$1(B.b7a))return 5
 if(x.$1(B.bad))return 0
 return D.m.ai(Math.abs(d),7)},
-d1S(d,e){return new C.aby(d,e,null)},
+d1V(d,e){return new C.aby(d,e,null)},
 JN(d,e){var x=d.a,w=d.b,v=Math.min(x,w*e)
-return A.xg(new A.z(x/2,w/2),Math.min(w,v/e),v)},
-c4_:function c4_(d){this.a=d},
+return A.xh(new A.z(x/2,w/2),Math.min(w,v/e),v)},
+c41:function c41(d){this.a=d},
 aby:function aby(d,e,f){this.b=d
 this.c=e
 this.a=f},
 aHP:function aHP(){},
 aHO:function aHO(d,e){this.a=d
 this.b=e},
-d01(d,e){return e.length===0?0:C.cBj(d-1,e)}},B,F,G
+d04(d,e){return e.length===0?0:C.cBm(d-1,e)}},B,F,G
 A=c[0]
 D=c[2]
 E=c[141]
@@ -204,7 +204,7 @@ w=g-f
 v=i+h*0.09
 x.R(new A.cT(w,v))
 x.R(new A.bp(w,e-a0))
-x.R(new A.Sx(a4,a2,a3-6.283185307179586-a2,!1))
+x.R(new A.Sy(a4,a2,a3-6.283185307179586-a2,!1))
 u=g+f
 x.R(new A.bp(u,v))
 a5.c8(x,a7)
@@ -428,8 +428,8 @@ x.drawLine.apply(x,[v,j,a0,j,k])
 k.delete()}},
 cV(d){return d.b!==this.b||d.c!==this.c}}
 var z=a.updateTypes(["y(y,e)","iS(y,Y)"])
-C.c4_.prototype={
-$1(d){return D.c.df(d,D.b.glq(this.a))},
+C.c41.prototype={
+$1(d){return D.c.d7(d,D.b.glq(this.a))},
 $S:176}
 C.aHP.prototype={
 $4(d,e,f,g){var x=A.c2($.ay().w),w=d-e
@@ -453,14 +453,14 @@ x.R(new A.h7(e,g,e,v))
 x.R(new A.bp(e,f))
 return x},
 $S:396};(function installTearOffs(){var x=a._static_2
-x(C,"d1V","cBj",0)
-x(C,"d1U","d1S",1)
-x(C,"d1T","d01",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.fc,[C.c4_,C.aHP,C.aHO])
+x(C,"d1Y","cBm",0)
+x(C,"d1X","d1V",1)
+x(C,"d1W","d04",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(A.fc,[C.c41,C.aHP,C.aHO])
 w(C.aby,A.iS)})()
 A.hd(b.typeUniverse,JSON.parse('{"aby":{"b_":[]}}'))
 var y={g:A.af("K<z>"),h:A.af("K<e>")};(function constants(){var x=a.makeConstList
-B.F4=new G.Of("assets/study/chem1/chem1_laws.json","chem1","\u0643\u064a\u0645\u064a\u0627\u0621 \u0639\u0627\u0645\u0629 \u0648\u062a\u062d\u0644\u064a\u0644\u064a\u0629 \xb7 \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u0623\u0648\u0644\u0649","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621","\u0627\u0628\u062d\u062b \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u0631\u0645\u0632\u2026 \u0645\u062b\u0644\u0627\u064b: \u0627\u0644\u0646\u0638\u0627\u0645\u064a\u0629","\u0627\u0644\u0645\u0648\u0636\u0648\u0639","\u0627\u0644\u0645\u0648\u0627\u0636\u064a\u0639","\u0647\u0627\u0644\u0645\u0648\u0636\u0648\u0639",C.d1U(),C.d1V(),C.d1T(),F.w7,!1,!1)
+B.F4=new G.Of("assets/study/chem1/chem1_laws.json","chem1","\u0643\u064a\u0645\u064a\u0627\u0621 \u0639\u0627\u0645\u0629 \u0648\u062a\u062d\u0644\u064a\u0644\u064a\u0629 \xb7 \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u0623\u0648\u0644\u0649","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621","\u0627\u0628\u062d\u062b \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u0631\u0645\u0632\u2026 \u0645\u062b\u0644\u0627\u064b: \u0627\u0644\u0646\u0638\u0627\u0645\u064a\u0629","\u0627\u0644\u0645\u0648\u0636\u0648\u0639","\u0627\u0644\u0645\u0648\u0627\u0636\u064a\u0639","\u0647\u0627\u0644\u0645\u0648\u0636\u0648\u0639",C.d1X(),C.d1Y(),C.d1W(),F.w7,!1,!1)
 B.apQ=B.F4
 B.b2b=x(["\u062a\u0631\u0633\u064a\u0628","\u0631\u0627\u0633\u0628","\u0637\u0631\u064a\u0642\u0629 \u0645\u0648\u0631","\u0627\u0644\u0641\u0636\u0629"],y.h)
 B.b3G=x([0.13,0.22,0.31],A.af("K<Y>"))
@@ -485,4 +485,4 @@ B.bp8=new A.a1(-0.02,0.6)
 B.bpb=new A.a1(-0.012,0.76)
 B.bq3=new A.a1(-0.03,0.64)
 B.bq4=new A.a1(-0.08,0.925)})()};
-(a=>{a["kNVEovaYZKuPN/sha+tPvKknkE0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["RCYIzNxQIjEjICCLu4UCBxRcXBk="]=a.current})($__dart_deferred_initializers__);

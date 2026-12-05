@@ -1,18 +1,18 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-cCt(d,e){if(C.b.n(e,"\u0646\u0648\u0627\u0633"))return 0
+cCw(d,e){if(C.b.n(e,"\u0646\u0648\u0627\u0633"))return 0
 if(C.b.n(e,"\u0642\u0646\u0648\u064a")||C.b.n(e,"\u0627\u0644\u0642\u062f\u0645"))return 1
 if(C.b.n(e,"\u062a\u0648\u062a\u0631")||C.b.n(e,"\u0634\u0639\u0631\u064a"))return 2
 if(C.b.n(e,"\u0631\u0637\u0648\u0628"))return 3
 if(C.b.n(e,"\u0643\u062b\u0627\u0641"))return 4
 return C.m.ai(Math.abs(d),5)},
-d5z(d,e){return new B.ah0(d,e,null)},
+d5C(d,e){return new B.ah0(d,e,null)},
 ah1(d,e){var y=d.a,x=d.b,w=Math.min(y,x*e)
-return A.xg(new A.z(y/2,x/2),Math.min(x,w/e),w)},
+return A.xh(new A.z(y/2,x/2),Math.min(x,w/e),w)},
 ah0:function ah0(d,e,f){this.b=d
 this.c=e
 this.a=f},
-d02(d,e){return e.length===0?0:B.cCt(d-1,e)}},D,E,F
+d05(d,e){return e.length===0?0:B.cCw(d-1,e)}},D,E,F
 J=c[1]
 A=c[0]
 C=c[2]
@@ -262,13 +262,13 @@ h.drawCircle(l+o*y.a,n+m*y.b,x,p)
 p.delete()}h.restore()},
 cV(d){return d.b!==this.b||d.c!==this.c}}
 var z=a.updateTypes(["y(y,e)","iS(y,Y)"]);(function installTearOffs(){var y=a._static_2
-y(B,"d5C","cCt",0)
-y(B,"d5B","d5z",1)
-y(B,"d5A","d02",0)})();(function inheritance(){var y=a.inherit
+y(B,"d5F","cCw",0)
+y(B,"d5E","d5C",1)
+y(B,"d5D","d05",0)})();(function inheritance(){var y=a.inherit
 y(B.ah0,A.iS)})()
 A.hd(b.typeUniverse,JSON.parse('{"ah0":{"b_":[]}}'));(function constants(){D.bdq=new A.bB(62614,"Lucide","lucide_icons",!1)
-D.F3=new F.Of("assets/study/phys1/phys1_laws.json","phys1","\u0641\u064a\u0632\u064a\u0627\u0621 \xb7 \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u0623\u0648\u0644\u0649","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0627\u0628\u062d\u062b \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u0631\u0645\u0632\u2026 \u0645\u062b\u0644\u0627\u064b: \u0627\u0644\u0646\u0648\u0627\u0633","\u0627\u0644\u062a\u062c\u0631\u0628\u0629","\u0627\u0644\u062a\u062c\u0627\u0631\u0628","\u0647\u0627\u0644\u062a\u062c\u0631\u0628\u0629",B.d5B(),B.d5C(),B.d5A(),D.bdq,!0,!0)
+D.F3=new F.Of("assets/study/phys1/phys1_laws.json","phys1","\u0641\u064a\u0632\u064a\u0627\u0621 \xb7 \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u0623\u0648\u0644\u0649","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0627\u0628\u062d\u062b \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u0631\u0645\u0632\u2026 \u0645\u062b\u0644\u0627\u064b: \u0627\u0644\u0646\u0648\u0627\u0633","\u0627\u0644\u062a\u062c\u0631\u0628\u0629","\u0627\u0644\u062a\u062c\u0627\u0631\u0628","\u0647\u0627\u0644\u062a\u062c\u0631\u0628\u0629",B.d5E(),B.d5F(),B.d5D(),D.bdq,!0,!0)
 D.apP=D.F3
 D.boG=new A.a1(0.1,0.72)
 D.bpX=new A.a1(-0.12,0.78)})()};
-(a=>{a["Jrx2KDUTEUtBveIo6/knIlpqifM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["k3lS9Tyj4iNOoZneUWLw6rfVWOQ="]=a.current})($__dart_deferred_initializers__);
