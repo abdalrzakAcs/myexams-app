@@ -1,18 +1,18 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-cEL(d,e){if(C.b.n(e,"\u0646\u0648\u0627\u0633"))return 0
+cEO(d,e){if(C.b.n(e,"\u0646\u0648\u0627\u0633"))return 0
 if(C.b.n(e,"\u0642\u0646\u0648\u064a")||C.b.n(e,"\u0627\u0644\u0642\u062f\u0645"))return 1
 if(C.b.n(e,"\u062a\u0648\u062a\u0631")||C.b.n(e,"\u0634\u0639\u0631\u064a"))return 2
 if(C.b.n(e,"\u0631\u0637\u0648\u0628"))return 3
 if(C.b.n(e,"\u0643\u062b\u0627\u0641"))return 4
 return C.m.aj(Math.abs(d),5)},
-d7X(d,e){return new B.ahi(d,e,null)},
-ahj(d,e){var y=d.a,x=d.b,w=Math.min(y,x*e)
+d80(d,e){return new B.ahh(d,e,null)},
+ahi(d,e){var y=d.a,x=d.b,w=Math.min(y,x*e)
 return A.xr(new A.A(y/2,x/2),Math.min(x,w/e),w)},
-ahi:function ahi(d,e,f){this.b=d
+ahh:function ahh(d,e,f){this.b=d
 this.c=e
 this.a=f},
-d2p(d,e){return e.length===0?0:B.cEL(d-1,e)}},D,E,F
+d2t(d,e){return e.length===0?0:B.cEO(d-1,e)}},D,E,F
 J=c[1]
 A=c[0]
 C=c[2]
@@ -20,7 +20,7 @@ B=a.updateHolder(c[41],B)
 D=c[9]
 E=c[140]
 F=c[53]
-B.ahi.prototype={
+B.ahh.prototype={
 aw(d,e){var y,x,w,v,u=this
 $.ay()
 y=A.aQ()
@@ -37,15 +37,15 @@ w.c=1.1
 w.d=C.cL
 v=A.aQ()
 v.r=C.d.N(Math.min(1,x*1.3)).gv(0)
-switch(C.m.aj(u.b,5)){case 1:u.aDJ(d,B.ahj(e,3.4),y,w)
+switch(C.m.aj(u.b,5)){case 1:u.aDJ(d,B.ahi(e,3.4),y,w)
 break
-case 2:u.aDV(d,B.ahj(e,2),y,w,v)
+case 2:u.aDV(d,B.ahi(e,2),y,w,v)
 break
-case 3:u.aP7(d,B.ahj(e,1.6),y,w,v)
+case 3:u.aP7(d,B.ahi(e,1.6),y,w,v)
 break
-case 4:u.aCM(d,B.ahj(e,1.25),y,w,v)
+case 4:u.aCM(d,B.ahi(e,1.25),y,w,v)
 break
-default:u.aVP(d,B.ahj(e,1.4),y,w,v)}},
+default:u.aVP(d,B.ahi(e,1.4),y,w,v)}},
 aVP(d,e,f,g,h){var y,x,w,v,u,t,s,r,q,p,o=e.c,n=e.a,m=o-n,l=e.b,k=e.d-l,j=l+k*0.08,i=m*0.14
 o-=i
 y=d.a
@@ -255,20 +255,20 @@ h.clipPath(y,$.oX(),!0)
 y=o*0.4
 v=n+m*0.62
 x.bt(new A.A(l-y,v),new A.A(l+y,v),g)
-for(j=[D.bqj,D.bp1,E.a1U],i=m*0.025,q=0;q<3;++q){y=j[q]
+for(j=[D.bqk,D.bp2,E.a1U],i=m*0.025,q=0;q<3;++q){y=j[q]
 x=Math.max(1.2,i)
 p=a0.br()
 h.drawCircle(l+o*y.a,n+m*y.b,x,p)
 p.delete()}h.restore()},
 cV(d){return d.b!==this.b||d.c!==this.c}}
 var z=a.updateTypes(["x(x,e)","iT(x,Y)"]);(function installTearOffs(){var y=a._static_2
-y(B,"d8_","cEL",0)
-y(B,"d7Z","d7X",1)
-y(B,"d7Y","d2p",0)})();(function inheritance(){var y=a.inherit
-y(B.ahi,A.iT)})()
-A.hg(b.typeUniverse,JSON.parse('{"ahi":{"b0":[]}}'));(function constants(){D.bdH=new A.bA(62614,"Lucide","lucide_icons",!1)
-D.Fa=new F.Os("assets/study/phys1/phys1_laws.json","phys1","\u0641\u064a\u0632\u064a\u0627\u0621 \xb7 \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u0623\u0648\u0644\u0649","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0627\u0628\u062d\u062b \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u0631\u0645\u0632\u2026 \u0645\u062b\u0644\u0627\u064b: \u0627\u0644\u0646\u0648\u0627\u0633","\u0627\u0644\u062a\u062c\u0631\u0628\u0629","\u0627\u0644\u062a\u062c\u0627\u0631\u0628","\u0647\u0627\u0644\u062a\u062c\u0631\u0628\u0629",B.d7Z(),B.d8_(),B.d7Y(),D.bdH,!0,!0)
+y(B,"d83","cEO",0)
+y(B,"d82","d80",1)
+y(B,"d81","d2t",0)})();(function inheritance(){var y=a.inherit
+y(B.ahh,A.iT)})()
+A.hg(b.typeUniverse,JSON.parse('{"ahh":{"b0":[]}}'));(function constants(){D.bdI=new A.bA(62614,"Lucide","lucide_icons",!1)
+D.Fa=new F.Or("assets/study/phys1/phys1_laws.json","phys1","\u0641\u064a\u0632\u064a\u0627\u0621 \xb7 \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u0623\u0648\u0644\u0649","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621","\u0627\u0628\u062d\u062b \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u0631\u0645\u0632\u2026 \u0645\u062b\u0644\u0627\u064b: \u0627\u0644\u0646\u0648\u0627\u0633","\u0627\u0644\u062a\u062c\u0631\u0628\u0629","\u0627\u0644\u062a\u062c\u0627\u0631\u0628","\u0647\u0627\u0644\u062a\u062c\u0631\u0628\u0629",B.d82(),B.d83(),B.d81(),D.bdI,!0,!0)
 D.aq3=D.Fa
-D.bp1=new A.Z(0.1,0.72)
-D.bqj=new A.Z(-0.12,0.78)})()};
-(a=>{a["AIKgWvqy8oOELW0Axl5QsAFLflY="]=a.current})($__dart_deferred_initializers__);
+D.bp2=new A.Z(0.1,0.72)
+D.bqk=new A.Z(-0.12,0.78)})()};
+(a=>{a["RSe/rkHNYkWMGNpkjMvIGVJMw3Y="]=a.current})($__dart_deferred_initializers__);
